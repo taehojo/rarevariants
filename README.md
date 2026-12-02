@@ -26,7 +26,8 @@ retained stratum record per variant as in `data/Table_S2_variant_data.csv`.
 ---
 
 Analysis code for a study of rare-variant regulatory impact in Alzheimer's
-disease-associated genes (Jo et al., manuscript under review).
+disease-associated genes (Jo et al., *Cell Reports* 45, 118374, 2026;
+[doi:10.1016/j.celrep.2026.118374](https://doi.org/10.1016/j.celrep.2026.118374)).
 
 Rare variants (MAF < 1%) in 85 AD-associated genes were scored with AlphaGenome
 across eight regulatory modalities and compared against case-control allele
